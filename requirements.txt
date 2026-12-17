@@ -1,0 +1,3 @@
+mysql-connector-python>=8.0
+tkintermapview>=1.32
+geopy>=2.4

@@ -1,0 +1,56 @@
+2026-12-07 15:15:32  LOGIN customer qwerty@gmail.com
+2026-12-07 15:16:52  Booking #1 created by customer 3
+2026-12-07 19:55:10  LOGIN customer qwerty@gmail.com
+2026-12-08 00:03:04  LOGIN customer qwerty@gmail.com
+2026-12-08 00:03:26  Booking #2 created by customer 3
+2026-12-08 00:23:32  LOGIN driver kiran@gmail.com
+2026-12-08 00:23:52  LOGOUT driver kiran@gmail.com
+2026-12-08 00:26:43  LOGIN driver kiran@gmail.com
+2026-12-08 00:26:58  LOGOUT driver kiran@gmail.com
+2026-12-08 00:28:24  LOGIN driver anuj@gmail.com
+2026-12-08 00:31:34  LOGIN driver anuj@gmail.com
+2026-12-08 00:31:45  LOGOUT driver anuj@gmail.com
+2026-12-08 00:37:55  LOGIN admin admin@taxi.com
+2026-12-08 00:38:27  LOGOUT admin admin@taxi.com
+2026-12-08 00:38:47  LOGIN driver anuj@gmail.com
+2026-12-08 00:38:59  LOGOUT driver anuj@gmail.com
+2026-12-08 00:39:14  LOGIN admin admin@taxi.com
+2026-12-08 00:39:24  Booking #2 assigned to driver 5
+2026-12-08 00:39:29  LOGOUT admin admin@taxi.com
+2026-12-08 00:40:52  LOGIN customer qwerty@gmail.com
+2026-12-08 00:41:14  LOGOUT customer qwerty@gmail.com
+2026-12-08 00:41:28  LOGIN driver anuj@gmail.com
+2026-12-08 00:44:37  LOGIN driver anuj@gmail.com
+2026-12-08 00:48:59  LOGIN admin admin@taxi.com
+2026-12-08 00:49:16  Booking #1 assigned to driver 5
+2026-12-08 00:49:22  LOGOUT admin admin@taxi.com
+2026-12-08 00:49:38  LOGIN driver anuj@gmail.com
+2026-12-08 00:52:53  LOGIN driver anuj@gmail.com
+2026-12-08 00:53:00  LOGOUT driver anuj@gmail.com
+2026-12-08 00:53:33  LOGIN admin admin@taxi.com
+2026-12-08 00:54:13  LOGOUT admin admin@taxi.com
+2026-12-08 00:54:26  LOGIN driver anuj@gmail.com
+2026-12-08 00:54:32  LOGOUT driver anuj@gmail.com
+2026-12-08 11:22:42  LOGIN customer qwerty@gmail.com
+2026-12-08 11:23:31  Booking #3 created by customer 3
+2026-12-08 11:23:38  LOGOUT customer qwerty@gmail.com
+2026-12-08 11:23:56  LOGIN admin admin@taxi.com
+2026-12-08 11:24:18  LOGOUT admin admin@taxi.com
+2026-12-08 11:24:37  LOGIN driver kiran@gmail.com
+2026-12-08 11:24:44  LOGOUT driver kiran@gmail.com
+2026-12-08 11:24:59  LOGIN admin admin@taxi.com
+2026-12-08 11:25:04  Booking #3 assigned to driver 4
+2026-12-08 11:25:08  LOGOUT admin admin@taxi.com
+2026-12-08 11:25:23  LOGIN driver kiran@gmail.com
+2026-12-08 11:25:52  LOGOUT driver kiran@gmail.com
+2026-12-08 11:26:11  LOGIN customer qwerty@gmail.com
+2026-12-09 12:20:08  LOGIN admin admin@taxi.com
+2026-12-17 21:17:00  LOGIN customer qwerty@gmail.com
+2026-12-17 21:18:11  Booking #4 created by customer 3
+2026-12-17 21:18:16  LOGOUT customer qwerty@gmail.com
+2026-12-17 21:18:33  LOGIN admin admin@taxi.com
+2026-12-17 21:19:07  Booking #4 assigned to driver 4
+2026-12-17 21:21:28  LOGOUT admin admin@taxi.com
+2026-12-17 21:23:30  LOGIN driver kiran@gmail.com
+2026-12-17 21:26:14  LOGOUT driver kiran@gmail.com
+2026-12-17 21:32:38  LOGIN admin admin@taxi.com
